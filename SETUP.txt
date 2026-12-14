@@ -1,0 +1,6 @@
+1. Extract this ZIP locally.
+2. Upload the .github folder, scripts folder and publications folder into your existing repository, preserving paths. GitHub's web upload may not preserve hidden folders: use Add file > Create new file to create .github/workflows/deploy.yml if needed.
+3. Upload your HTML documents into publications/ (not the repository root).
+4. Settings > Pages > Build and deployment > Source: GitHub Actions.
+5. Actions > Publish The Praxis Folio: confirm green check. Then Settings > Pages > Visit site.
+Note: HTML documents must be self-contained, with embedded CSS/images/scripts, or external resources may be missing. This starter scans HTML files directly inside publications/, not subfolders.
